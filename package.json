@@ -35,12 +35,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pataputok/paputok.git"
+    "url": "git+https://github.com/noelrohi/paputok.git"
   },
   "bugs": {
-    "url": "https://github.com/pataputok/paputok/issues"
+    "url": "https://github.com/noelrohi/paputok/issues"
   },
-  "homepage": "https://github.com/pataputok/paputok#readme",
+  "homepage": "https://github.com/noelrohi/paputok#readme",
   "engines": {
     "node": ">=18"
   }
