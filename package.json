@@ -1,0 +1,47 @@
+{
+  "name": "paputok",
+  "version": "1.0.0",
+  "description": "Filipino terminal fireworks - kwitis, watusi, luces, at iba pa!",
+  "main": "src/index.ts",
+  "type": "module",
+  "bin": {
+    "paputok": "src/index.ts"
+  },
+  "scripts": {
+    "start": "bun src/index.ts",
+    "dev": "bun --watch src/index.ts"
+  },
+  "files": [
+    "src",
+    "kwitis",
+    "apoy",
+    "manny"
+  ],
+  "keywords": [
+    "animation",
+    "ascii",
+    "art",
+    "terminal",
+    "cli",
+    "filipino",
+    "fireworks",
+    "paputok",
+    "kwitis",
+    "new-year",
+    "philippines",
+    "manny-pacquiao"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pataputok/paputok.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pataputok/paputok/issues"
+  },
+  "homepage": "https://github.com/pataputok/paputok#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
